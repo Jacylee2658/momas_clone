@@ -1,0 +1,142 @@
+/* ---------- MOBILE (default) ---------- */
+.footer {
+  padding: 40px 16px 24px;
+  background: #213029; /* TODO: check exact dark green hex in Figma */
+  color: #ffffff;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.footer-logo img {
+  height: 36px;
+  width: auto;
+}
+
+/* ----- Accordion columns ----- */
+.footer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 0;
+  background: none;
+  border: none;
+  color: #9ca3af; /* TODO: check grey in Figma */
+  font-size: 16px;
+  text-align: left;
+}
+
+.footer-toggle-icon {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* Links are hidden until the column gets the "open" class */
+.footer-links {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  padding: 8px 0 16px;
+  list-style: none;
+  font-size: 14px;
+}
+
+.footer-column.open .footer-links {
+  display: flex;
+}
+
+.footer-links a:hover {
+  opacity: 0.75;
+}
+
+.external-arrow {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+
+/* ----- Bottom bar ----- */
+/* column-reverse puts the icons ABOVE the copyright on mobile, as in Figma */
+.footer-bottom {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.footer-copyright {
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-socials img {
+  width: 24px;
+  height: 24px;
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  /* Background fills the full width; padding keeps the content at 1280px max */
+  .footer {
+    padding: 64px max(40px, calc((100% - 1280px) / 2)) 32px;
+  }
+
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  /* Logo takes one third, columns take two thirds */
+  .footer-logo {
+    flex: 1;
+  }
+
+  .footer-logo img {
+    height: 40px;
+  }
+
+  .footer-columns {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+
+  /* On desktop the headings are plain labels, not buttons */
+  .footer-heading {
+    padding: 0 0 20px;
+    font-size: 14px;
+    pointer-events: none;
+  }
+
+  .footer-toggle-icon {
+    display: none;
+  }
+
+  /* Links are always visible on desktop, whether or not the column is "open" */
+  .footer-links {
+    display: flex;
+    padding: 0;
+    font-size: 15px;
+    gap: 16px;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 64px;
+  }
+}
