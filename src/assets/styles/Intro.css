@@ -1,0 +1,59 @@
+/* ---------- MOBILE (default) ---------- */
+.intro {
+  padding: 32px 0;
+  background: var(--bg-light);
+}
+
+.intro-text {
+  max-width: 370px;
+  margin: 0 auto 24px;
+  padding: 0 16px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-grey);
+}
+
+/* The row scrolls sideways when the photos are wider than the screen */
+.gallery {
+  display: flex;
+  gap: 12px;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none; /* hides the scrollbar in Firefox */
+}
+
+.gallery::-webkit-scrollbar {
+  display: none; /* hides the scrollbar in Chrome and Edge */
+}
+
+/* flex-shrink: 0 stops the photos being squashed to fit the row */
+.gallery-photo {
+  width: 230px;
+  height: 160px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .intro {
+    padding: 64px 0;
+  }
+
+  .intro-text {
+    max-width: 960px;
+    margin-bottom: 48px;
+    font-size: 18px;
+  }
+
+  .gallery {
+    padding: 0 64px;
+  }
+
+  .gallery-photo {
+    width: 340px;
+    height: 255px;
+  }
+}

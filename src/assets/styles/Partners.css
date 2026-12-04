@@ -1,0 +1,18 @@
+/* ---------- MOBILE (default) ---------- */
+.partners {
+  padding: 16px;
+  background: var(--bg-light);
+}
+
+/* width: 100% scales the strip to the screen; height: auto keeps its proportions */
+.partners-image {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .partners {
+    padding: 24px 64px;
+  }
+}

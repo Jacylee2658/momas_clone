@@ -1,0 +1,85 @@
+/* ---------- MOBILE (default) ---------- */
+.navbar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  padding: 0 16px;
+  background: var(--bg-light);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-logo img {
+  height: 36px;
+}
+
+.navbar-toggle {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--text-dark);
+}
+
+/* Menu is hidden on mobile until the "open" class is added */
+.navbar-links {
+  display: none;
+  position: absolute;
+  top: 72px;
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  z-index: 10;
+}
+
+.navbar-links.open {
+  display: flex;
+}
+
+.navbar-links a {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navbar-links a:hover {
+  color: var(--green);
+}
+
+.navbar-cta {
+  background: var(--green);
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.navbar-cta:hover {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .navbar {
+    padding: 0 64px;
+  }
+
+  .navbar-toggle {
+    display: none;
+  }
+
+  .navbar-links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    padding: 0;
+    background: transparent;
+    border-bottom: none;
+  }
+}

@@ -1,0 +1,42 @@
+/* Brand colours: change these in ONE place and the whole site updates */
+:root {
+  --green: #2e8b57;        /* TODO: replace with exact button hex from Figma */
+  --bg-light: #f5faf7;     /* navbar background, taken from your Figma */
+  --text-dark: #1f2937;    /* TODO: replace with heading hex from Figma */
+  --text-grey: #6b7280;    /* TODO: replace with paragraph hex from Figma */
+  --border: #e5e7eb;
+}
+
+/* Reset: removes the browser's default spacing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #ffffff;
+  color: var(--text-dark);
+}
+
+#root {
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

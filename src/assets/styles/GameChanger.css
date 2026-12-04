@@ -1,0 +1,121 @@
+/* ---------- MOBILE (default) ---------- */
+.game-changer-section {
+  padding: 32px 16px;
+  background: var(--bg-light);
+}
+
+.game-changer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+/* ----- Top text ----- */
+.gc-text-content {
+  max-width: 360px;
+}
+
+.gc-heading {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+.gc-subheading {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.gc-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-grey);
+}
+
+/* ----- Before / After images ----- */
+.gc-images-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* one column on mobile: Before above After */
+  gap: 16px;
+  width: 100%;
+}
+
+.gc-image-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gc-image-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* Fixed ratio + object-fit: cover keeps both photos the same size even if the originals differ */
+.gc-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ----- More Info link ----- */
+.gc-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+.gc-link span {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.gc-link:hover span {
+  transform: translateX(4px); /* arrow nudges right on hover */
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .game-changer-section {
+    padding: 96px 64px;
+  }
+
+  .game-changer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+  }
+
+  .gc-text-content {
+    max-width: 720px;
+  }
+
+  .gc-heading {
+    font-size: 36px;
+  }
+
+  .gc-subheading {
+    font-size: 20px;
+  }
+
+  .gc-description {
+    font-size: 17px;
+  }
+
+  /* Two columns: Before on the left, After on the right */
+  .gc-images-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .gc-image-label {
+    font-size: 16px;
+  }
+}

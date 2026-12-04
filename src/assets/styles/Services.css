@@ -1,0 +1,97 @@
+/* ---------- MOBILE (default) ---------- */
+.services {
+  padding: 32px 16px;
+  background: var(--bg-light);
+}
+
+.services-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.services-title span {
+  color: var(--green);
+}
+
+.services-subtitle {
+  margin: 8px 0 24px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-grey);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.service-card {
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #d9efe2; /* TODO: check exact border hex in Figma */
+  border-radius: 20px;
+  /* Makes the colour change fade instead of snapping */
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* The PNG already contains the rounded box, so no background or border here */
+.service-icon {
+  margin-bottom: 32px;
+}
+
+.service-icon img {
+  width: 44px;
+  height: 44px;
+}
+
+.service-name {
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--green);
+  transition: color 0.3s ease;
+}
+
+.service-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-grey);
+  transition: color 0.3s ease;
+}
+
+/* Hover only applies on devices with a real mouse, so phones don't get a stuck green card after a tap */
+@media (hover: hover) {
+  .service-card:hover {
+    background-image: linear-gradient(135deg, #1f3d2e, #2e8b57);
+    border-color: transparent;
+  }
+
+  .service-card:hover .service-name,
+  .service-card:hover .service-text {
+    color: #ffffff;
+  }
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .services {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 64px;
+  }
+
+  .services-title {
+    font-size: 36px;
+  }
+
+  .services-subtitle {
+    margin-bottom: 48px;
+    font-size: 17px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

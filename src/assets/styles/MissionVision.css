@@ -1,0 +1,97 @@
+/* ---------- MOBILE (default) ---------- */
+.about {
+  padding: 32px 0;
+  background: var(--bg-light);
+  overflow: hidden;
+}
+
+.about-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.about-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 16px;
+}
+
+.about-title {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.about-title span {
+  color: var(--green);
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4b5563; /* TODO: check exact grey in Figma */
+}
+
+.about-image {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.about-curve {
+  display: block;
+  /* width: 100%; */
+  height: auto;
+  margin: 32px 0;
+}
+
+/* ---------- DESKTOP (1024px and wider) ---------- */
+@media (min-width: 1024px) {
+  .about {
+    padding: 96px 0;
+  }
+
+  .about-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    text-align: left;
+  }
+
+  .about-icon {
+    margin: 0 0 16px;
+  }
+
+  .about-text {
+    max-width: 480px;
+    padding-left: 96px;
+  }
+
+  .about-image {
+    width: 460px;
+    height: 280px;
+    object-fit: cover;
+    justify-self: end;
+  }
+
+  .about-row.reverse .about-text {
+    padding-left: 0;
+  }
+
+  .about-row.reverse .about-image {
+    order: -1;
+    justify-self: start;
+  }
+
+  .about-curve {
+    margin: 64px 0;
+  }
+}
